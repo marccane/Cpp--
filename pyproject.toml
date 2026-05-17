@@ -9,11 +9,11 @@ authors = ["Kevin Orr <kevinorr54@gmail.com>"]
 "c++--cc" = "cppmm.cli:compile"
 
 [tool.poetry.dependencies]
-python = "^3.7"
-click = "^7.0"
+python = ">=3.10,<4.0"
+click = "^8.4.0"
 
-[tool.poetry.dev-dependencies]
-pytest = "^6.0"
+[tool.poetry.group.dev.dependencies]
+pytest = "^9.0"
 
 [build-system]
 requires = ["poetry-core>=1.0.0"]
